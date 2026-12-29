@@ -1,0 +1,51 @@
+{
+  "retrieval": [
+    {
+      "question": "What's new in AI?",
+      "keyword_hit": true,
+      "hybrid_hit": true,
+      "scores": [
+        0.484,
+        0.04
+      ]
+    },
+    {
+      "question": "What causes ocean tides?",
+      "keyword_hit": false,
+      "hybrid_hit": true,
+      "scores": [
+        0.619,
+        0.082
+      ]
+    },
+    {
+      "question": "How do solar panels generate electricity?",
+      "keyword_hit": false,
+      "hybrid_hit": true,
+      "scores": [
+        0.71,
+        0.238
+      ]
+    },
+    {
+      "question": "How is softmax used in transformer attention?",
+      "keyword_hit": true,
+      "hybrid_hit": true,
+      "scores": [
+        0.87,
+        0.333
+      ]
+    },
+    {
+      "question": "Why do urban areas stay hot at night?",
+      "keyword_hit": false,
+      "hybrid_hit": true,
+      "scores": [
+        0.699,
+        0.334
+      ]
+    }
+  ],
+  "claims_correct": 6,
+  "claims_total": 6
+}

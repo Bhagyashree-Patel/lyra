@@ -1,0 +1,102 @@
+[
+  {
+    "model": "qwen2.5:1.5b",
+    "exact": 4,
+    "total": 6,
+    "median_seconds": 0.22999999999999998,
+    "results": [
+      {
+        "question": "How many volunteers enrolled?",
+        "expected": "48",
+        "answer": "48",
+        "passed": true,
+        "seconds": 0.28
+      },
+      {
+        "question": "When did it reach Harbor?",
+        "expected": "11:45",
+        "answer": "11:45",
+        "passed": true,
+        "seconds": 0.25
+      },
+      {
+        "question": "How deep is the river?",
+        "expected": "unknown",
+        "answer": "unknown",
+        "passed": true,
+        "seconds": 0.11
+      },
+      {
+        "question": "How many in 2024?",
+        "expected": "26",
+        "answer": "26",
+        "passed": true,
+        "seconds": 0.21
+      },
+      {
+        "question": "Which route costs less?",
+        "expected": "south",
+        "answer": "The South route costs less.",
+        "passed": false,
+        "seconds": 0.26
+      },
+      {
+        "question": "Did the study prove causation?",
+        "expected": "no",
+        "answer": "unknown",
+        "passed": false,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "model": "tinyllama:latest",
+    "exact": 0,
+    "total": 6,
+    "median_seconds": 0.35,
+    "results": [
+      {
+        "question": "How many volunteers enrolled?",
+        "expected": "48",
+        "answer": "The Elm trial enrolled 48 volunteers in July.",
+        "passed": false,
+        "seconds": 1.01
+      },
+      {
+        "question": "When did it reach Harbor?",
+        "expected": "11:45",
+        "answer": "When it reached Harbor at 11:45, according to the given text.",
+        "passed": false,
+        "seconds": 0.23
+      },
+      {
+        "question": "How deep is the river?",
+        "expected": "unknown",
+        "answer": "[2] The river is 72 km long.\nYes, the river is deep enough to support aquatic life. The depth of the river is not specified in the given text.",
+        "passed": false,
+        "seconds": 0.35
+      },
+      {
+        "question": "How many in 2024?",
+        "expected": "26",
+        "answer": "Based on the given text, the 2024 survey counted 26 seaals.",
+        "passed": false,
+        "seconds": 0.23
+      },
+      {
+        "question": "Which route costs less?",
+        "expected": "south",
+        "answer": "Based on the given text, the North route costs 8 eurocents, while the South route costs 5 eurocents. Therefore, the North route costs less.",
+        "passed": false,
+        "seconds": 0.35
+      },
+      {
+        "question": "Did the study prove causation?",
+        "expected": "no",
+        "answer": "No, the study did not prove a cause-effect relationship. The study observed an association between the use of a specific type of medication and the risk of developing a specific type of cancer. However, causality cannot be established based on observational data alone.",
+        "passed": false,
+        "seconds": 0.49
+      }
+    ]
+  }
+]
